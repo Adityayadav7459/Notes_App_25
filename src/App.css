@@ -40,3 +40,16 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Small helpers for the Notes app */
+.notes-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Ensure note list scrolls when content grows */
+.notes-scroll {
+  max-height: 60vh;
+  overflow: auto;
+}
